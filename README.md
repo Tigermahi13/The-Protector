@@ -25,7 +25,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python3 app.py
-              ```
+```
 Open in browser http://127.0.0.1:5000
 
 
@@ -37,7 +37,7 @@ git clone https://github.com/Tigermahi13/The-Protector.git
 cd the-protector
 pip install -r requirements.txt
 python app.py
-             ```
+```
 Open in browser http://127.0.0.1:5000
 
 
@@ -49,11 +49,11 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python app.py
-             ```
+```
 In CMD, activate using
 ```bash
 .venv\Scripts\Activate.bat
-                          ```
+```
 Open in browser http://127.0.0.1:5000
 
 
